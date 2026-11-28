@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VRUND — a student-made product collection showcase.">
+    <meta name="theme-color" content="#f5f3eb">
+    <title>VRUND. | Discover Your Everyday</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="announcement">
+        <span>✦ A COLLECTION OF EVERYDAY FAVOURITES</span>
+        <span class="announcement-right">STUDENT PROJECT · 2026</span>
+    </div>
+
+    <header class="header">
+        <a href="#home" class="logo">VRUND<span>.</span></a>
+
+        <nav class="nav" id="nav">
+            <a class="nav-link active" href="#home">Home</a>
+            <a class="nav-link" href="#shop">Shop</a>
+            <a class="nav-link" href="#about">About</a>
+            <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <a href="#shop" class="header-link">
+            Explore collection <span>↗</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open menu" aria-expanded="false"
+                type="button">☰</button>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    DISCOVER · SHOP · ENJOY
+                </p>
+
+                <h1>
+                    VRUND<span class="dot">.</span><br>
+                    <span class="hero-subtitle">
+                        More than just<br> a collection.
+                    </span>
+                </h1>
+
+                <p class="hero-description">
+                    Explore a handpicked mix of tech, fashion and
+                    everyday accessories — all in one place.
+                </p>
+
+                <a href="#shop" class="button button-dark">
+                    Explore collection <span>↗</span>
+                </a>
+
+                <p class="hero-footnote">A PERSONAL FRONT-END PROJECT</p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-shape shape-one"></div>
+                <div class="hero-shape shape-two"></div>
+
+                <div class="hero-photo">
+                    <img
+                        src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=1100&auto=format&fit=crop&q=85"
+                        alt="Fashion collection">
+                </div>
+
+                <div class="hero-sticker">
+                    UPGRADE<br>YOUR VIBE<span>✳</span>
+                </div>
+
+                <div class="hero-side-note">
+                    THE EVERYDAY EDIT / 001
+                </div>
+            </div>
+        </section>
+
+        <section class="shop-section" id="shop">
+            <div class="shop-heading">
+                <p class="eyebrow centered">
+                    <span class="eyebrow-line"></span>
+                    OUR COLLECTION
+                    <span class="eyebrow-line"></span>
+                </p>
+
+                <h2>Explore our products<span>.</span></h2>
+
+                <p class="shop-intro">
+                    A little bit of everything.
+                    Find something that fits your everyday.
+                </p>
+            </div>
+
+            <div class="shop-tools">
+                <label class="search-wrap">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search products..."
+                        aria-label="Search products">
+                </label>
+
+                <div class="filters" id="filters">
+                    <button class="filter active" data-category="All" type="button">All products</button>
+                    <button class="filter" data-category="Electronics" type="button">Electronics</button>
+                    <button class="filter" data-category="Fashion" type="button">Fashion</button>
+                    <button class="filter" data-category="Accessories" type="button">Accessories</button>
+                    <button class="filter" data-category="Lifestyle" type="button">Lifestyle</button>
+                    <button class="filter" data-category="Gaming" type="button">Gaming</button>
+                    <button class="filter" data-category="Study" type="button">Study</button>
+                </div>
+            </div>
+
+            <div class="result-line">
+                <span id="resultCount">103 products</span>
+                <span>CURATED FOR EVERYDAY USE</span>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+
+            <p class="catalogue-note">
+                All products shown are catalogue examples for this
+                student project. No orders or payments are available.
+            </p>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-art">
+                <div class="about-art-circle"></div>
+                <div class="about-art-label">
+                    GOOD<br>THINGS<br>LIVE HERE.
+                </div>
+                <div class="about-art-small">VRUND / 2026</div>
+            </div>
+
+            <div class="about-copy">
+                <p class="eyebrow">ABOUT VRUND</p>
+
+                <h2>Built for curious minds<span>.</span></h2>
+
+                <p>
+                    VRUND is an independent student website concept
+                    made to showcase a mix of technology, style and
+                    useful everyday products. It is a front-end
+                    design project created for learning and practice.
+                </p>
+
+                <a href="#contact" class="text-link">
+                    Get to know the project <span>↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div>
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Have a question<span>?</span></h2>
+                <p>
+                    This is a student project.
+                    Feel free to get in touch about the website.
+                </p>
+            </div>
+
+            <a class="button button-light" href="mailto:hello@example.com">
+                Contact us <span>↗</span>
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-top">
+            <a href="#home" class="logo footer-logo">VRUND<span>.</span></a>
+
+            <p>Discover your everyday.</p>
+
+            <div class="social-links">
+                <a href="#contact" aria-label="GitHub">GH</a>
+                <a href="#contact" aria-label="Instagram">IG</a>
+                <a href="#contact" aria-label="YouTube">YT</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 VRUND. Student project.</span>
+            <span>NOT AN OFFICIAL STORE · NO ONLINE ORDERS</span>
+            <a href="#home">BACK TO TOP ↑</a>
+        </div>
+    </footer>
+
+    <div class="modal-backdrop" id="modalBackdrop">
+        <section class="product-modal" role="dialog"
+                 aria-modal="true" aria-labelledby="modalName">
+
+            <button class="modal-close" id="modalClose"
+                    type="button" aria-label="Close product details">×</button>
+
+            <img id="modalImage" src="" alt="">
+
+            <div class="modal-copy">
+                <p class="eyebrow" id="modalCategory"></p>
+                <h2 id="modalName"></h2>
+                <p id="modalDescription"></p>
+                <strong id="modalPrice"></strong>
+
+                <span class="availability">
+                    ● Listed in the VRUND collection
+                </span>
+
+                <small>
+                    This is a product showcase only.
+                    Ordering is not available.
+                </small>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
